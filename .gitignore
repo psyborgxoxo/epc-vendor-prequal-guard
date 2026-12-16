@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 prequal_traces.jsonl
+stage1_prequal_output.json
