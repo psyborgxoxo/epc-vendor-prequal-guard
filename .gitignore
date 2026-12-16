@@ -5,3 +5,12 @@ __pycache__/
 .pytest_cache/
 prequal_traces.jsonl
 stage1_prequal_output.json
+*.db
+*.sqlite*
+logs/
+triage_output.json
+triage_brief.md
+quotation_import.*
+apollo_priority_queue.json
+crm_outreach_queue.*
+enrichment_cache.json
